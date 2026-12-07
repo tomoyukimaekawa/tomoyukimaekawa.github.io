@@ -122,13 +122,26 @@ def build():
     styles = (ROOT / 'templates/styles.css').read_text(encoding='utf-8')
     research_styles = (ROOT / 'templates/research.css').read_text(encoding='utf-8')
     contents = (render_home(home), render_research(research, publications['entries']), render_publications(publications))
+    pages = dict(zip(PAGES, contents))
+    titles = {'class.html': 'Class'}
+    courses = []
+    for course in load('classes'):
+        filename = course['file']
+        if Path(filename).name != filename or not filename.endswith('.html') or filename in pages or filename in titles:
+            raise ValueError(f'Invalid or duplicate course filename: {filename}')
+        titles[filename] = course['title']
+        anchor = link({'href': './' + filename, 'text': course['title']})
+        courses.append(f'<li lang="ja">{anchor}</li>')
+        pages[filename] = section(course['title'], paragraph(course['content']))
+    pages['class.html'] = section('Class', '<ul>' + ''.join(courses) + '</ul>')
     return {name: template.substitute(
-        title=text(site['title']), heading=text(site['heading']),
+        language='ja' if name in titles and name != 'class.html' else 'en',
+        title=text((titles[name] + ' | ' if name in titles else '') + site['title']), heading=text(site['heading']),
         navigation=' '.join(link(item).replace('<a ', '<a aria-current="page" ', 1)
                             if item['href'] == './' + name else link(item)
                             for item in site['navigation']),
         styles=styles + (research_styles if name == 'research.html' else ''), content=content)
-        for name, content in zip(PAGES, contents)}
+        for name, content in pages.items()}
 
 
 def main():

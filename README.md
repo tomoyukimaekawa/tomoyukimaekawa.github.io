@@ -11,13 +11,14 @@ Python 3.9以降を使用します。追加パッケージは不要です。
 | `data/home.json` | 所属、学歴、職歴、授業、受賞、助成、講演、学会活動、査読、アウトリーチ、報道 |
 | `data/publications.json` | 論文・解説・報告記事の書誌情報と業績一覧の分類・掲載順 |
 | `data/research.json` | 研究テーマ、説明、画像、関連論文の参照 |
+| `data/classes.json` | Classの授業一覧と各授業ページの本文・ファイル名 |
 | `data/site.json` | ページタイトル、共通見出し、ナビゲーション |
 | `templates/page.html` | 全ページ共通のHTMLレイアウト |
 | `templates/styles.css` | 全ページ共通のCSS |
 | `templates/research.css` | 研究ページにだけ追加するCSS |
 | `imgs/` | 研究紹介の画像 |
 
-ルートの `index.html`、`research.html`、`publications.html` は生成物です。
+ルートの `index.html`、`research.html`、`publications.html`、`class.html`、各授業のHTML は生成物です。
 これらを直接編集せず、データまたはテンプレートを変更してください。
 表示順はJSONの配列順です。年やIDによる自動ソートは行いません。
 

@@ -13,6 +13,10 @@
     {
       "href": "./publications.html",
       "text": "Publications"
+    },
+    {
+      "href": "./class.html",
+      "text": "Class"
     }
   ]
 }
