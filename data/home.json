@@ -399,6 +399,11 @@
     "items": [
       {
         "paragraphs": [
+          "International Journal of Social Robotics"
+        ]
+      },
+      {
+        "paragraphs": [
           "自然言語処理"
         ]
       },
@@ -462,6 +467,15 @@
   {
     "title": "Outreach",
     "items": [
+      {
+        "title": "Yoshiwara High School",
+        "paragraphs": [
+          "School–University Outreach: \"Introducing the Department of Computer Science and Recent Artificial Intelligence Technologies\"",
+          [
+            "September 2026"
+          ]
+        ]
+      },
       {
         "title": "Shizuoka University Summer Open Campus",
         "paragraphs": [

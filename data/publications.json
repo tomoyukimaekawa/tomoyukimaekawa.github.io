@@ -337,6 +337,17 @@
       "title": "\"CECESSモデルによる文脈の可視化と予測,\"",
       "publication": "第33回日本ロボット学会学術講演会, 2B2-08, 2015."
     },
+    "cogsci-meetup-report-2026": {
+      "authors": "Tomoyuki Maekawa, Shione Iwabuchi, and Ruoxi Qi,",
+      "title": "CogSci Meetup 2026 in Hamamatsu 参加報告",
+      "publication": "Cognitive Studies: Bulletin of the Japanese Cognitive Science Society, vol. 33, no. 4, pp. 971-973, 2026. (Conference report; in Japanese.)",
+      "link": {
+        "text": "",
+        "href": "",
+        "target": "_blank",
+        "rel": "noopener noreferrer"
+      }
+    },
     "jsai-os14-report-2025": {
       "authors": "Yosuke Fukuchi, Tomoyuki Maekawa, Kazunori Terada, Seiji Yamada, and Michita Imai,",
       "title": "\"OS-14「信頼と納得の人─ AI インタラクション」,\"",
@@ -437,6 +448,7 @@
     {
       "title": "Other Publications",
       "publications": [
+        "cogsci-meetup-report-2026",
         "jsai-os14-report-2025",
         "scains-presenter-overview-2025",
         "jsai-os6-report-2024"
